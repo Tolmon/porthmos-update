@@ -1,3 +1,5 @@
+> **This repository is archived.** Its code moved, with history, to [Tolmon/porthmos-node](https://github.com/Tolmon/porthmos-node) under `crates/`. Versions tagged here still build.
+
 # porthmos-update
 
 `porthmos-update` is a library for self-update from a signed release manifest; [its README](porthmos-update/README.md) shows how to use it. `porthmos-release` is the tool [Porthmos](https://github.com/Tolmon/porthmos) packages, signs and verifies its releases with; it holds the key those releases are trusted by. `porthmos-update` depends on no Porthmos crate; `porthmos-release` depends on `porthmos-update` only.
